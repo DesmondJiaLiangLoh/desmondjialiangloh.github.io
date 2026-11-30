@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Semiconductor Yield Analytics</title><style>*{box-sizing:border-box}body{margin:0;background:#0b1524;color:#e4edf7;font:16px/1.6 system-ui,sans-serif}main,nav{max-width:1120px;margin:auto;padding:24px}nav{display:flex;gap:20px;flex-wrap:wrap}a{color:#70e0d1}h1{font-size:clamp(32px,5vw,58px);line-height:1.1;margin:16px 0}h2{margin-top:45px;font-size:28px}h3{margin:0}small,.muted{color:#a9bbce}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card,details{background:#14263a;border:1px solid #30465b;border-radius:14px;padding:20px;margin:12px 0}button,select{font:inherit;padding:10px;border-radius:8px;background:#18354a;color:white;border:1px solid #70e0d1}summary{cursor:pointer;color:#70e0d1}svg{width:100%;height:auto}footer{margin:40px 0;color:#a9bbce}pre{white-space:pre-wrap} .tag{color:#70e0d1;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+header,footer{max-width:1120px;margin:auto;padding:24px}header nav{padding:0}main{padding-top:12px}.project-links{display:flex;flex-direction:column;gap:10px;margin-top:18px}.project-links a{display:block;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}.primary{background:#70e0d1;color:#0b1524}.secondary{border:1px solid #49677e}a:focus-visible{outline:3px solid #fff;outline-offset:3px}.project-links a:hover{text-decoration:underline}footer{border-top:1px solid #30465b;font-size:14px}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}html{scroll-behavior:smooth} table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #49677e;text-align:left}input{max-width:100%}</style></head><body><main><nav><a href="index.html">Home</a><a href="semiconductor-yield-process-optimisation.html">Original research</a><a href="semiconductor-demo.html">Python reference</a><a href="https://github.com/DesmondJiaLiangLoh/semiconductor-yield-process-optimisation">GitHub</a></nav><pre># Original industrial research — 2010
+
+**Semiconductor Assembly Misprocessing Causes Investigating and Process Improving** — Bachelor of Industrial Statistics with Honours, Universiti Utara Malaysia; Carsem (M) Sdn. Bhd., M-Site, MICRO Front-of-Line, June–November 2010.
+
+The original report describes descriptive and inferential analysis using Microsoft Office Excel and SPSS. This public digest preserves the historical methodology and reported findings, not the raw company records or native SPSS/Excel files (not supplied).
+
+| Stage | Original methodology | Original deliverable |
+|---|---|---|
+| 1 | PCA on 31 customers and 12 reject variables; component scores; Ward hierarchical clustering then K-means | Component variance/loadings, scatter plots, dendrogram, agglomeration schedule, cluster membership (Appendix D) |
+| 2 | Multiple linear regression on 71 low-yield sublots and ten wire-bond parameters | Correlation matrix, coefficients, model summary and ANOVA (Appendix E) |
+| 3 | Three temperature treatments; physical wire-bond experiment; one-way ANOVA on shear, diameter and thickness | Experimental observations and ANOVA tables (Appendices C/F) |
+| 4 | Production implementation and process capability follow-up | Chapter 6 documents adoption and improving ball shear Cpk trend |
+
+The author reports collaborating with engineers and technicians to implement the recommendation and receiving a Process Engineer job offer following presentation and deployment. No claim of accepting the offer.
+
+## Archive inventory
+Title/Acknowledgement/Abstract; main project report; Appendices A–F. Original files are retained privately because they include manufacturing records, identifiers and internal information. No native .sav, .spv or Excel workbook was included.
+
+## Statistical integrity
+The original PCA reported 83.035% cumulative variance; standardized raw-count PCA in the private review did not reproduce this. The regression summary is internally inconsistent and was not reproduced. Experimental means were reproduced, but repeated measurement sequences and lack of randomisation prevent treating the naive ANOVA as definitive causal evidence. Production adoption is a historical report, not a controlled estimate of improvement.
+</pre><p><a href="semiconductor-demo.html">Explore modern Python reference</a></p></main></body></html>
